@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**majidkhan17171/majidkhan17171** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>Hey there👋</h2> <br/>
+I'm Majid, a front-end engineer based in Pakistan.<br/><br/>
+I design and build web-pages or mobile apps using web technologies and i make app designs using figma.<br/><br/>
+If an idea pops into my head, chances are I will build it and ship it.<br/><br/>
+My main tech stack is react, JS, tailwind and html css why not. My favorite tools are figma and adobe xd.<br/><br/>
+I've got a bunch of pinned projects,but my favorite is the eurotsi.com<br/><br/><br/>
+**Fun Facts:**
+-I'm a nerd
+-I love nature
+-I'm a Perfectionist
+-**Hobbies**: gamming🎮, gym💪, hiking🚶‍➡️
